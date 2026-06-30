@@ -722,53 +722,70 @@ transform:scale(1);
 
 }
 
-.kneelSvg{
+.heartSvg{
 
-width:280px;
+width:240px;
 height:auto;
 
-filter:drop-shadow(0 0 25px rgba(255,51,102,.35));
+filter:drop-shadow(0 0 25px rgba(255,51,102,.4));
 
 }
 
-.groundShadow{
-
-fill:rgba(0,0,0,.35);
-
-}
-
-.figureFill{
-
-fill:#2b1d4a;
-
-}
-
-.hairFill{
-
-fill:#1a1230;
-
-}
-
-.boxFill{
-
-fill:#3a2a55;
-
-stroke:rgba(255,255,255,.3);
-stroke-width:1;
-
-}
-
-.boxLidFill{
+.bigHeart{
 
 fill:#ff3366;
 
+animation:heartPulse 2.4s ease-in-out infinite;
+
+transform-origin:160px 130px;
+
 }
 
-.diamondFill{
+@keyframes heartPulse{
 
-fill:#fff;
+0%,100%{
 
-filter:drop-shadow(0 0 6px white);
+transform:scale(1);
+
+}
+
+50%{
+
+transform:scale(1.06);
+
+}
+
+}
+
+.orbitHeart{
+
+animation:orbitSpin 6s linear infinite;
+
+transform-origin:160px 130px;
+
+}
+
+.smallHeart{
+
+fill:#ffb3c6;
+
+opacity:.9;
+
+}
+
+@keyframes orbitSpin{
+
+from{
+
+transform:rotate(0deg) translateY(0);
+
+}
+
+to{
+
+transform:rotate(360deg) translateY(0);
+
+}
 
 }
 
